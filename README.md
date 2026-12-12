@@ -5,4 +5,6 @@ Solutions are organized by training day. Open a day folder to see the LeetCode p
 ## Days
 
 - [Day 1](Day%201/) — LeetCode 53, 75, 217, 238, 283, and 189
-- [Day 2](Day%202/) — Add the next day's solutions here
+- [Day 2](Day%202/) — LeetCode 42, 128, 169, 242, and 268
+- [Day 3](Day%203/) — LeetCode 19, 83, 141, 160, 206, 876, 2095, 392, and 796
+- [Day 4](Day%204/) — Add the LeetCode solutions completed on Day 4 here
